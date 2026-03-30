@@ -1,0 +1,35 @@
+# image_publish_node:
+#   ros__parameters:
+#     cam_port: '/dev/video0'
+#     cam_width: 2592
+#     cam_height: 1944
+#     cam_format: 'YUY2'
+#     out_width: 1280
+#     out_height: 720
+
+# image_publish_node4:
+#   ros__parameters:
+#     cam_port: '/dev/video0'
+#     cam_width: 2592
+#     cam_height: 1944
+#     cam_format: 'YUY2'
+#     out_width: 1280
+#     out_height: 720
+#     base_hz: 10.0
+#     output_encoding: 'bgr8'
+#     exposure_mode: 1     # 0: auto, 1: manual
+#     exposure_time_absolute: 100  # unit: 100µs (100 = 10ms)
+
+image_publish_node5:
+  ros__parameters:
+    cam_port: '/dev/video1'
+    cam_width: 2592
+    cam_height: 1944
+    cam_format: 'YUY2'
+    out_width: 1920
+    out_height: 1080
+    base_hz: 10.0
+    output_encoding: 'bgr8'
+    exposure_mode: 1     # 0: auto, 1: manual
+    exposure_time_absolute: 100  # unit: 100µs (100 = 10ms)
+    compute_hw: 0        # nvvidconv compute-hw: 0=VIC(default), 1=GPU, 2=VIC(explicit)
